@@ -1,0 +1,273 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    display: flex;
+    background-color: black;
+    background-size: cover;
+}
+.navbar{
+    display: flex;
+    height: 50px;
+    background-color: black;
+    align-items: center;
+    color: aliceblue;
+}
+.menu{
+    margin-left: 20px;
+    padding: 5px;
+    color: white;
+    font-size: 20px;
+    width: 50px;
+}
+.logo{
+    color: red;
+    padding-left: 10px;
+    padding-top: 2px;
+    font-style: bold;
+    font-size: 28px;
+    width: 43px;
+}
+#yt{
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding-top: 1px;
+    width: 200px;
+}
+.search{
+    display: flex;
+    align-items:start;
+    width: 500px;
+
+
+}
+.search input{
+    margin-left: 100px;
+    height: 30px;
+    width: 500px;
+    border: 2px solid silver;
+    border-radius: 10px;
+    background-color: silver;
+}
+.search button{
+
+    height: 30px;
+    width: 50px;
+    padding-left: 5px;
+    margin-left: 2px;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: gray;
+}
+.microphone{
+    border: 2px solid black;
+    background-color: gray;
+    color: white;
+    margin: 10px;
+    font-size: 20px;
+    padding: 3px;
+    width: 35px;
+    border-radius: 50px;
+}
+
+.rightside{
+    display: flex;
+   align-items: center;
+   justify-content: end;
+    color: white;
+    font-size:20px;
+    padding: 10px;
+    margin: 10px;
+    width: 480px;
+}
+.rightside p{
+    padding: 10px;
+
+}
+.rightside i{
+    padding :10px;
+    width: 10px;
+    margin: 5px;
+}
+#house{
+    border: 2px solid black;
+    color: white;
+    padding: 10px;
+    width: 70px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    
+ }
+ #shorts{
+    border: 2px solid black;
+    color: white;
+    padding: 10px;
+    width: 70px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    
+ }
+ #subs{
+    border: 2px solid black;
+    color: white;
+    padding: 10px;
+    width: 70px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    
+ }
+ #you{
+    border: 2px solid black;
+    color: white;
+    padding: 10px;
+    width: 70px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    
+ }
+  #history{
+    border: 2px solid black;
+    color: white;
+    padding: 10px;
+    width: 70px;
+    align-items: center;
+    font-size: 20px;  
+ }
+.leftside {
+    margin-top: 20px;
+    height: 500px;          
+    padding: 10px;
+    display: flex;
+    flex-direction: column; 
+    background-color: black;
+    color: white;
+    align-items: center;
+}
+
+.pictures{
+    margin: 30px;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: aliceblue;
+
+}
+
+#pict1 img,#pict2 img,#pict3 img,#pict4 img,#pict5 img,#pict6 img,#pict7 img,#pict8 img,#pict9 img{
+    border: 2px solid black;
+    border-radius: 20px;
+    display: flex;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    background-color: silver;
+}
+@media screen and (max-width: 480px) {
+    .leftside{
+        display: none;
+    }
+    
+    #p1 img,#p2 img,#p3 img,#p4 img,#p5 img,#p6 img,#p7 img,#p8 img,#p9 img{
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 40px;
+    width: 40px;
+
+    }
+    .pictures {
+        padding: 5px;
+        margin: 0px;
+        width: 100%; 
+        font-size: 14px;
+
+    }
+    .pictures img{
+        width: 95%;
+        height: 200px;
+    }
+    .pictures div .video-text .description {
+        font-size: 13px;
+    }
+    .search input {
+        width: 40%;
+        height: 28px;
+        font-size: 12px;
+    }
+    .search button {
+       display: flex;
+       justify-content: center;
+       font-size: 20px;
+       align-items: center;
+    }
+    .navbar{
+        display: flex;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .leftside {
+        width: 60px;
+        padding: 10px 5px;
+    }
+
+    .leftside div {
+        flex-direction: column;
+        align-items: center;
+        font-size: 12px;
+    }
+
+    .pictures div {
+        width: 48%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        display: flex;
+    }
+
+    #yt {
+        display: none;
+    }
+
+    .search {
+        display: flex;
+        justify-content: end;
+        order: 3;
+        width: 100px;
+        margin-top: 10px;
+    }
+    .rightside{
+        display: none;
+    }
+    .search input{
+        display: none;
+    }
+    
+    .leftside {
+        display: none;
+    }
+
+    .pictures div {
+        width: 100%;
+    }
+
+    .pictures {
+        padding: 10px;
+        gap: 10px;
+    }
+}
